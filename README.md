@@ -209,9 +209,9 @@ Nitin Rajput
 B.Tech Computer Science Engineering
 Full-Stack Developer
 
-LinkedIn: https://www.linkedin.com/in/YOUR_LINKEDIN
+LinkedIn: https://www.linkedin.com/in/nitinrajput8389/
 
-GitHub: https://github.com/YOUR_GITHUB
+GitHub: https://github.com/Nitin9838
 
 📜 License
 
